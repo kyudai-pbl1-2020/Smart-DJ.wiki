@@ -13,7 +13,7 @@
 - [ ] データの受け渡し形式を決める（Determine the data transfer format）
 
 
-## デイリースクラム（Daily scrum）
+## デイリースクラム（Daily scrum）17:45 ~ 18:00
 ### 前回から今回までに行ったこと（What we did from the last time to this time）
 ### 次回までに行うこと（What to do by next time）
 ### 課題（Problem）
