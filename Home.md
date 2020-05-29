@@ -10,6 +10,7 @@
 ### Hu
 - [ ] IFTTTの使い方を理解する（Understand how to use IFTTT）
 ### 共通
+- [ ] 自分のタスクを最小単位に分割してissueに追加する（Split your task into the smallest units and add them to the issue）
 - [ ] データの受け渡し形式を決める（Determine the data transfer format）
 
 
