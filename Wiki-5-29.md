@@ -1,0 +1,23 @@
+# Wiki　5/27
+
+##タスク割り当て，計画作成（Task assignment, planning）
+### Tanaka
+- [ ] センサー情報の取得方法を理解する（Understand how to get sensor information）
+- [ ] センサー情報を実際に取得する（Actually get sensor information）
+### Nakagawa, Yamate
+- [ ] 
+### Hu
+### 共通
+- [ ] データの受け渡し形式を決める（Determine the data transfer format）
+
+
+## デイリースクラム（Daily scrum）17:45 ~ 18:00
+### 前回から今回までに行ったこと（What we did from the last time to this time）
+### 次回までに行うこと（What to do by next time）
+### 課題（Problem）
+
+## KPT
+### Keep
+### Problem
+### Try
+
