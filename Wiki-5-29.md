@@ -1,12 +1,14 @@
-# Wiki　5/27
+# Wiki　5/29
 
 ##タスク割り当て，計画作成（Task assignment, planning）
 ### Tanaka
 - [ ] センサー情報の取得方法を理解する（Understand how to get sensor information）
 - [ ] センサー情報を実際に取得する（Actually get sensor information）
 ### Nakagawa, Yamate
-- [ ] 
+- [ ] 気象庁から学習用データ集め（Collect data for learning from JMA）
+- [ ] 天気予測プログラムの実装（Implementation of weather forecast program）
 ### Hu
+- [ ] IFTTPとPythonを使って音楽を流す（Play music using IFTTP and Python）
 ### 共通
 - [ ] データの受け渡し形式を決める（Determine the data transfer format）
 
