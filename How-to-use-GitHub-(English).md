@@ -25,8 +25,13 @@
 - Click the "Merge Pull Request" when all the other members approve.
 
 ### 4. Make sure to update the local master and merge it into your working branch when other people make changes to the master
-- `git branch` 今のbranchの確認(*がついているbranchが今いるbranch)
-- 今いる場所がmasterなら`git pull origin master` リモートのmasterブランチの内容をローカルのmasterブランチに反映
-- 今いる場所が作業branchなら2のcommitまでして`git checkout master` master branchに移動してから`git pull origin master`
-- `git checkout 作業ブランチ` 作業ブランチに移動
-- `git merge master` 作業ブランチにmasterブランチの内容をmerge
+- `git branch` 今check working branch (The branch with the * is working the branch)
+- If working branch is master : 
+    - `git pull origin master` Reflects the contents of the remote master branch to the local master branch
+- If working branch is own branch : 
+    - `git add -A`
+    - `git commit -m "Message"`
+    - `git checkout master`
+    - `git pull origin master`
+- `git checkout branch-name` 作move to a branch named branch-name
+- `git merge master` merge the contents of the master branch into the working branch
