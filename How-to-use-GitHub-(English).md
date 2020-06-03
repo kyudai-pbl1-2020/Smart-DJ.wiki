@@ -16,16 +16,15 @@
 - `git add -A` Select the files to commit (select all files with -A)
 - `git commit -m "Message"` Committ with a message
 - `git push origin branch-name` Push branch-name to the remote 
-- Sending a Pull Requests on a github web page(Pull Requests -> new Pull Requests -> )
+- Sending a Pull Requests on a github web page(Pull Requests -> new Pull Requests, Add members to assigners)
 
-### 3. 自分以外の3人のレビューが終わったらmasterにmergeする
-- 3人にレビューしてもらう
-- レビューする人はokだと思ったら"approve"を選択する
-- okでなければコードを修正して2をもう一度する
-- 3人全員がapproveしたら"Merge Pull Request"を押す
+### 3. When the other 3 people's reviews are done, merge them into the master
+- Have a member review it.
+- If the reviewer thinks it's OK, select "approve"
+- If it's not OK, fix the code and do 2 again
+- Click the "Merge Pull Request" when all the other members approve.
 
-
-### 4. 他の人がmasterに変更を加えたら，必ずローカルのmasterを更新し，自分の作業ブランチにmergeしておく
+### 4. Make sure to update the local master and merge it into your working branch when other people make changes to the master
 - `git branch` 今のbranchの確認(*がついているbranchが今いるbranch)
 - 今いる場所がmasterなら`git pull origin master` リモートのmasterブランチの内容をローカルのmasterブランチに反映
 - 今いる場所が作業branchなら2のcommitまでして`git checkout master` master branchに移動してから`git pull origin master`
