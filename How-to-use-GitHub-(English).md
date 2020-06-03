@@ -2,7 +2,7 @@
 1. When you write your own source code, do the work after branching
 1. When the work is done, send out a Pull Requests and have it reviewed
 1. When the other member's reviews are done, merge them into the master
-1. Make sure to update the local master and merge it into your working branch when other people make changes to the master
+1. Make sure to update the local master and merge it into your working branch when other members make changes to the master
 
 ## Details of git command
 ### 1. When you write your own source code, do the work after branching
