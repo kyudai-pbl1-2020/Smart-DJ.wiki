@@ -1,9 +1,9 @@
-`git branch`
-`git checkout master`
-`git pull origin master`
-`git checkout 作業ブランチ`
-`git merge master`
-`git add -A`
-`git commit -m "Message"`
-`git push origin 作業ブランチ名`
-githubのwebページ上でpullrequestを出す
+- `git branch` 今のブランチの確認
+- `git checkout master` masterブランチに移動
+- `git pull origin master` リモートのmasterブランチの内容をローカルのmasterブランチに反映
+- `git checkout 作業ブランチ` 作業ブランチに移動
+- `git merge master` 
+- `git add -A`
+- `git commit -m "Message"`
+- `git push origin 作業ブランチ名`
+- githubのwebページ上でpullrequestを出す
