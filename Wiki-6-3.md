@@ -3,32 +3,32 @@
 ##タスク割り当て，計画作成（Task assignment, planning）
 ### Tanaka
 - [ ] センサー情報を実際に取得する（Actually get sensor information）
-- [ ] git hub のリポジトリ移譲（）
+- [x] git hub のリポジトリ移譲（）
 ### Nakagawa, Yamate
+- [x] gitの使い方まとめ
 - [ ] 天気予測プログラムを完成させる
 ### Hu
-- [ ] IFTTTを使って音楽を流す（Play music using IFTTT）
+- [x] IFTTTを使って音楽を流す（Play music using IFTTT）
 ### 共通
-- [ ] git講座（git course）
+- [x] git講座（git course）
 
 
 ## デイリースクラム（Daily scrum）17:45 ~ 18:00
 ### 前回から今回までに行ったこと（What we did from the last time to this time）
 ### 次回までに行うこと（What to do by next time）
 #### Tanaka
-- [ ] センサー情報を実際に取得する（Actually get sensor information）
+- [ ] 入力データのサンプル作成（Create sample of input data）
 #### Nakagawa Yamate
-- [ ] 天気予測プログラムを完成させる
+- [ ] 天気予測プログラムを完成させる（Complete the weather forecast program）
 #### Hu
-- [ ] IFTTTを使って音楽を流す（Play music using IFTTT）
+- [ ] 作ったプログラムをPushする（Push the created program）
 #### common
-- [ ] review
+- [ ] ラベルの受け渡し方法を具体化する（Realize the label delivery method）
 ### 課題（Problem）
+use more English! All this.
+githubの使い方をwikiにまとめているので各自参考にすること．（Please refer to each person because the usage of github is summarized in the wiki.）
 
 ## KPT
 ### Keep
-チャットを確認できていた（We was able to confirm the chat）
 ### Problem
-Gitの使い方が分からない（how to use git）
 ### Try
-Pull Request
