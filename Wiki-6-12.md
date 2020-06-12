@@ -5,12 +5,12 @@
 - [ ] 表情を識別する（identify facial expression）
 - [ ] 顔画像のサイズを統一する（Unify the size of face images）
 ### Yamate
-- [ ] センサー情報を実際に取得する（Actually get sensor information）
-- [ ] データ収集（Collect data）
+- [x] センサー情報を実際に取得する（Actually get sensor information）
+- [x] データ収集（Collect data）
 ### Nakagawa
-- [ ] 写真の中で顔がある個所を見つける（Find where the face is in the photo）
+- [x] 写真の中で顔がある個所を見つける（Find where the face is in the photo）
 ### Hu
-- [ ] 一定時間ごとにパソコンのカメラで写真を撮る（Take a picture with computer camera）
+- [x] 一定時間ごとにパソコンのカメラで写真を撮る（Take a picture with computer camera）
 ### 共通
 
 Label
@@ -19,35 +19,21 @@ Label
 -season(spring, summer, autumn, winter)
 -facial expression()
 
-追加機能（additionai functions）
-
-
-
-表情ラベルをtwitterで送信
-OpenCV 
-フィードバック（feedback）
-
-
-## デイリースクラム（Daily scrum）17:45 ~ 18:00
-### 前回から今回までに行ったこと（What we did from the last time to this time）
-### 次回までに行うこと（What to do by next time）
-#### Tanaka
+### 次回やること
+### Tanaka Nakagawa Hu
 - [ ] 表情を識別する（identify facial expression）
-#### Yamate
-- [ ] センサー情報を実際に取得する（Actually get sensor information）
+- [ ] 顔画像のサイズを統一する（Unify the size of face images）
+### Yamate
+- [ ] センサーデータを整理する（organize sensor data）
 - [ ] データ収集（Collect data）
-- [ ] git ignore
-#### Nakagawa
-- [ ] 写真の中で顔がある個所を見つける（Find where the face is in the photo）
-#### Hu
-- [ ] パソコンのカメラで写真を撮る（Take a picture with computer camera）
-
-#### common
 
 ### 課題（Problem）
-
+- [ ] review
 
 ## KPT
 ### Keep
+チャットでの応答が早い（Fast response in chat）
 ### Problem
+英会話（English conversation）
 ### Try
+Nothing
