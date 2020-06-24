@@ -9,15 +9,26 @@
 - [x] 顔の画像を探す，もしくは撮影する．（Find or take an image of your face.）
 - [x] 画像をimageフォルダに保存
 - [ ] センサーデータを使って天候予測
+twitterのAPIトークンを取ってtweetができるようになった
+天気予測のモデルでエラー
+(You can now tweet by taking the API token of twitter
+Error in weather forecast model)
 ### Hu
 - [ ] imageフォルダの画像をランダムに参照
+error
 ### Yamate
 - [ ] MQTT+IFTTTを使って
 ラベルをMQTTに飛ばす→スマートスピーカーで受け取る　IFTTTが使える
 （Skip the label to MQTT → Receive with smart speaker | IFTTT can be used）
+スマートスピーカーがDocker
+音楽　
+スまーとスピーカー：IFTTTでできる？　if(tweet)→that(SmartSpeaker)×　自分で作る　AmazonAWS　山手君のアカウントでやってみる？
+音楽を流すWebサイト： サーバーを経由する必要がある　きつい
+ローカル×
+phone：　←←←（Approve）
 ### common
-- [ ] 現状の確認(Check the current status) ← MOST IMPORTANT!  1st
-- [ ] 表情認識の扱いについて（Decide how to handle facial expression recognition） 2nd
+- [x] 現状の確認(Check the current status) ← MOST IMPORTANT!  1st
+- [x] 表情認識の扱いについて（Decide how to handle facial expression recognition） 2nd
  3rd
 - [ ] 各自，全体の進捗状況を確認する（Check the progress of each person）
 
@@ -25,9 +36,9 @@
 ### Tanaka
 -[] Creation of presentation materials
 ### Nakagawa
--[] Find a way to use facial expression recognition
--[] Find or take an image of your face.
--[] Save image to image folder
+-[x] Find a way to use facial expression recognition
+-[x] Find or take an image of your face.
+-[x] Save image to image folder
 ### Hu
 -[] image Randomly browse images in folder 
 ### Yamate
@@ -48,11 +59,19 @@ Label
 
 ### 次回やること
 ### Tanaka
-### Nakagawa Hu
+- [ ] 発表資料作成（Create presentation materials）
+- [ ] IFTTT Phone
+### Nakagawa
+- [ ] センサーデータを使って天候予測
+### Hu
+- [ ] imageフォルダの画像をランダムに参照
 ### Yamate
+- [ ] MQTT+IFTTTを使ってラベルをMQTTに飛ばす→スマートスピーカーで受け取る
+- [ ] 金曜朝にSlackで集合場所を連絡（Contact the meeting place via Slack on Friday morning）
 ### common
-
-
+- [ ] 遅くても1時に集合（Meeting at 1 o'clock at the latest）
+- [ ] 各自，全体の進捗状況を確認する（Check the progress of each person）
+- [ ] 発表資料の訂正（Correction of presentation materials）
 
 ### 課題（Problem）
 
