@@ -21,9 +21,12 @@
 ### Hu
 ### Yamate
 ### common
-- [ ] if分岐で音楽を決定（Determine music by if branch）
-- [ ] 通しで動かす（Move through）
-- [ ] dockerでカメラを動かす（move camera with docker）
+- [ ] if分岐で音楽を決定（Determine music by if branch）[2nd]
+- [ ] ラベルをSlackに通知（Notify label to Slack）[4th]
+- [ ] 通しで動かす（Move through）[5th]
+- [ ] dockerでカメラを動かす（move camera with docker）[6th]
+- [ ] タスクの再確認（Task reconfirmation）[1st]
+- [ ] projectにタスクを追加（Add task to project）[2nd]
 
 ### 課題（Problem）
 
