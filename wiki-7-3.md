@@ -27,7 +27,7 @@
         - [ ] 現在流している音楽名の表示（Display of the name of the currently playing music）A
         - [ ] Webページの装飾（decoration Website）A
     - [ ] バックエンド（backend）
-        - [ ] 今まで作ったプログラムをWebアプリに適応（Accept input of face image）C 
+        - [ ] 今まで作ったプログラムをWebアプリに適応（Adapt the programs you have created to web applications）C 
         - [ ] 顔画像の入力を受け付ける（Accept input of face image）B
     - [ ] ラベルに対応した音楽を流す（）D
 fraskの勉強
