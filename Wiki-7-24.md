@@ -2,9 +2,14 @@
 
 ##タスク割り当て，計画作成（Task assignment, planning）
 ### Tanaka, 
+- [ ] 動画を小窓で表示（display music in litle window）
 ###Nakagawa
+- [ ] JavaScriptでWebページの装飾
 ### Hu
+- [ ] 遷移後のページの装飾（Decoration of the page after the transition）
 ### Yamate
+- [ ] 最新のセンサーデータを記録
+- [ ] センサーデータを直近で最新のものを参照
 ### common
 - [ ] Webページの装飾（decoration Website）　<<1st>>
 - [ ] 音楽を流す手段を検討
@@ -27,6 +32,8 @@
     - [ ] バックエンド（backend）
         - [x] 今まで作ったプログラムをWebアプリに適応（Adapt the programs you have created to web applications）C 
         - [x] 顔画像の入力を受け付ける（Accept input of face image）B
+        - [ ] 最新のセンサーデータを記録
+        - [ ] センサーデータを直近で最新のものを参照
 
 ### 次回やること
 ### Tanaka
